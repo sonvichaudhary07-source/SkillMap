@@ -1,83 +1,113 @@
+# SkillMap: Tech Job Market Intelligence & Hiring Trends Dashboard
 
-# Bulgaria Tech Job Market Intelligence Dashboard
-
-**Author**: Emre Pelzer  
-**Tools Used**: Python, SQL, Power BI, NLP (Flair), Gradio  
-**Target Audience**: Recruiters, hiring managers, tech professionals, and analysts interested in Bulgaria’s evolving tech job market.
+**Author:** Sonvi Chaudhary
+**Tools Used:** Python, BeautifulSoup, SQLite, Pandas, Power BI
 
 ---
 
 ## Project Overview
 
-This project analyzes and visualizes over 400 job postings from the top three Bulgarian tech hubs — Sofia, Varna, and Plovdiv — to uncover trends, skill demands, and hiring patterns. It was created to showcase advanced data skills through a full pipeline: from custom AI-powered web scraping to interactive dashboard delivery.
+SkillMap is a data analytics project designed to analyze technology hiring trends and skill demand across job postings. The project collects job market data through web scraping, processes it using an ETL pipeline, and presents actionable insights through an interactive Power BI dashboard.
 
-The final result is a Power BI dashboard that gives decision-makers immediate, actionable insights into Bulgaria’s tech job landscape.
+The goal is to help aspiring professionals, recruiters, and analysts understand which technical skills are most in demand, how hiring patterns vary across roles, and which competencies offer the greatest career opportunities.
 
 ---
 
-## Key Features & Highlights
+## Key Features
 
-- **Custom Job Scraper**  
-  Built with **BeautifulSoup**, enhanced by **Flair NLP** for automatic skill extraction. Includes a **Gradio UI** allowing users to filter jobs by city, experience level, work type, and more.
+### Automated Data Collection
 
-  ![Scraper Preview](images/ScraperPreview.png) <
+* Built a web scraping pipeline using Python and BeautifulSoup.
+* Extracted information from 5,000+ job postings including job title, company, location, and required skills.
+* Stored structured data in a SQLite database for analysis .
 
-  🔒 The full AI-powered LinkedIn scraper + GUI is available as a licensed product.  
-  Contact me or get access here: www.linkedin.com/in/emre-pelzer-b14148324
+### ETL Pipeline
 
-- **Full ETL Pipeline**  
-  Includes Python scripts for cleaning, validating, and loading data into a structured **SQLite database** with well-defined schema.
+* Cleaned and standardized raw job posting data.
+* Removed duplicates and handled missing values.
+* Created reusable data processing workflows using Pandas.
 
-- **Powerful Dashboard (Power BI)**  
-  Features bar charts, stacked visuals, pie charts, and slicers. Visuals include:
-  - Top skills demand (e.g., Python, SQL, Excel)
-  - Role-seniority breakdown
-  - Company hiring leaderboard
-  - And more
+### Interactive Power BI Dashboard
 
-- **Organized Repo Structure**
-  - `data/`: raw, cleaned, and analyzed datasets
-  - `scripts/`: scraping, cleaning, validation, loading
-  - `notebooks/`: analysis and visualization planning
-  - `dashboard/`: final `.pbix` and `.pdf` file
-  - `plots/`: exported visualizations
+The dashboard provides insights into:
+
+* Most in-demand technical skills
+* Hiring trends across job roles
+* Skill gap analysis
+* Salary and demand patterns (where available)
+* Technology popularity rankings
+* Role distribution across industries
 
 ---
 
 ## Key Insights
 
-- **Python** is the most in-demand skill, appearing in over 1 out of 5 postings.
-- Most roles are mid-level or senior — junior roles are relatively rare.
-- Sofia dominates tech hiring, with Varna and Plovdiv far behind.
-- Top companies hiring include **myPOS**, **MentorMate**, and **Luxoft**.
-- Skill combinations show strong co-occurrence of Python with SQL and Excel.
+* Python, SQL, and Power BI emerged among the most frequently requested skills.
+* Data Analyst, BI Analyst, and Data Scientist roles showed significant overlap in skill requirements.
+* Several high-demand skills demonstrated strong market demand but relatively lower candidate availability.
+* Hiring demand varied considerably across different technical domains and experience levels.
 
 ---
 
-## Dashboard Preview
+## Tech Stack
 
-![Dashboard Preview](dashboard/BulgariaTechMarketDashboard.jpg)
-
----
-
-## How to Use
-
-1. Clone the repo  
-   `git clone https://github.com/emrepel03/bulgaria-job-market-dashboard.git`
-
-2. Open the `.pbix` file in Power BI Desktop (Windows required).  
-   File path: `dashboard/BulgariaTechMarketDashboard.pbix`
-
-3. Or explore the data manually:  
-   - Check `data/analysis/` for ready-made CSVs
-   - View visualizations in `plots/` or `notebooks/exploratory_analysis`
-   - Review code in `scripts/` and `notebooks/`
+| Category        | Tools         |
+| --------------- | ------------- |
+| Programming     | Python        |
+| Web Scraping    | BeautifulSoup |
+| Data Processing | Pandas        |
+| Database        | SQLite        |
+| Visualization   | Power BI      |
+| Version Control | Git, GitHub   |
 
 ---
 
-## About Me
+## Project Workflow
 
-I am Emre Pelzer, a Data Science & AI graduate with a passion for data analysis and practical insights.  
-This project is part of my public portfolio — feel free to [connect with me on LinkedIn](https://www.linkedin.com/in/emre-pelzer-b14148324).
+1. Collect job posting data through web scraping.
+2. Clean and validate datasets.
+3. Load processed data into SQLite.
+4. Perform exploratory data analysis.
+5. Build interactive Power BI visualizations.
+6. Generate hiring trend and skill demand insights.
 
 ---
+
+## Dashboard Highlights
+
+* Top Skills Demand Analysis
+* Hiring Trend Monitoring
+* Skill Gap Identification
+* Job Role Distribution
+* Market Intelligence Reporting
+
+---
+
+## Future Improvements
+
+* Add automated daily data refresh.
+* Expand coverage to additional job portals.
+* Integrate salary prediction models.
+* Build recommendation systems for skill development.
+
+---
+
+## Repository Structure
+
+```text
+data/
+scripts/
+dashboard/
+notebooks/
+images/
+README.md
+```
+
+---
+
+## Author
+
+**Sonvi Chaudhary**
+
+* LinkedIn: https://www.linkedin.com/in/sonvi-chaudhary-263085313
+* GitHub: https://github.com/sonvichaudhary07-source
